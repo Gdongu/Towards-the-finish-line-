@@ -2,7 +2,7 @@
 
 움직이고 회전하는 발판 사이를 뛰어넘어 결승선에 도달하는 **3D 플랫폼 게임**입니다. 발판의 움직임을 읽기 어려울 때는 슬로우 모션으로 점프 타이밍을 잡고, 점프가 조금 모자랄 때는 장애물 모서리를 잡고 올라설 수 있습니다.
 
-[프로젝트 홈페이지](https://kdw1102.imweb.me/Towardthefinishline) · [플레이 영상: 시작부터 결승선까지](https://youtu.be/eG20lvpm8s8) · [게임 빌드 다운로드](https://naver.me/5o0cTBYd)
+[프로젝트 홈페이지](https://kdw1102.imweb.me/Towardthefinishline) · [플레이 영상](https://youtu.be/eG20lvpm8s8) · [게임 빌드 다운로드](https://naver.me/5o0cTBYd)
 
 [![Toward the finish line! 대표 화면 — 클릭하면 플레이 영상으로 이동합니다](https://cdn-optimized.imweb.me/v2/brand/S20260802eaf9fc95f5402/4ffa5eac-b293-4435-aa60-0424c634d7cf)](https://youtu.be/eG20lvpm8s8)
 
